@@ -1,0 +1,24 @@
+CREATE TABLE `testimonials_banner` (
+  `id` INT NOT NULL AUTO_INCREMENT,
+  `banner_title` VARCHAR(255) NULL,
+  `banner_image` TEXT NULL,
+  `section1title` VARCHAR(255) NULL,
+  `section2title` VARCHAR(255) NULL,
+  `section1subtitle` VARCHAR(255) NULL,
+  `section2subtitle` VARCHAR(255) NULL,
+  `created_at` TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP,
+  `updated_at` TIMESTAMP NULL,
+  PRIMARY KEY (`id`));
+
+
+ALTER TABLE `testimonials` 
+ADD COLUMN `title` VARCHAR(255) NULL AFTER `status`,
+ADD COLUMN `location` VARCHAR(255) NULL AFTER `title`,
+ADD COLUMN `hospital_name` VARCHAR(255) NULL AFTER `location`,
+ADD COLUMN `youtube_link` TEXT NULL AFTER `hospital_name`,
+CHANGE COLUMN `name` `name` VARCHAR(255) NULL DEFAULT NULL ,
+CHANGE COLUMN `email` `testimonial` TEXT NULL DEFAULT NULL ;
+
+
+ALTER TABLE `testimonials` 
+ADD COLUMN `testimonial_type` VARCHAR(45) NULL AFTER `updated_at`;
