@@ -14,9 +14,7 @@
             <div class="table-responsive">
 
                 <table class="table table-bordered table-striped">
-
                     <thead>
-
                         <tr>
                             <th>#</th>
                             <th>Player</th>
