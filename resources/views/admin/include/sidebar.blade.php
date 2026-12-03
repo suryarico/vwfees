@@ -4,7 +4,7 @@
         <div class="profile clearfix">
             <div class="" align="center">
                 <a href="{{ route('admin.dashboard') }}">
-                    <h6><img src="{{ asset('public/images/logo.jpg') }}" alt="Logo" height="100px" width="100px" /></h6>
+                    <h6><img src="{{ asset('images/logo.jpg') }}" alt="Logo" height="100px" width="100px" /></h6>
                     <h3 style="color: #fffbf0;">Victory Warriors</h3>
                     <h4 style="color: #fffbf0;">Fees Management</h4>
                 </a>
