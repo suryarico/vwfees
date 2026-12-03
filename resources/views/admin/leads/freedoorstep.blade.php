@@ -31,7 +31,7 @@
                                                 </button>
                                             </div>
                                             {{-- <div class="col-sm-4">
-                                                <a href="{{ asset('public/tractor.csv') }}" target="_BLANK"> <button
+                                                <a href="{{ asset('tractor.csv') }}" target="_BLANK"> <button
                                                         class="btn btn-warning"> <i
                                                             class="fa fa-download icon-white"><span></i> Download Upload
                                                         Format </span> </button> </a>
@@ -177,7 +177,7 @@
                 title: 'Free Doorstep {{ date('d-m-Y') }}'
             }]
         });
-        $('#state_id').on('change', function() {
+        $('#state_id').on('change', function () {
             //$('#allteam').hide(300);
             var state_id = $(this).val();
             var CSRF_TOKEN = document.querySelector('meta[name="csrf-token"]').getAttribute("content");
@@ -189,13 +189,13 @@
                     "_token": CSRF_TOKEN
                 },
                 dataType: "json",
-                success: function(response) {
+                success: function (response) {
                     $('#district_id').html(response);
 
                 }
             });
         });
-        $('#district_id').on('change', function() {
+        $('#district_id').on('change', function () {
             //$('#allteam').hide(300);
             var district_id = $(this).val();
             var CSRF_TOKEN = document.querySelector('meta[name="csrf-token"]').getAttribute("content");
@@ -207,7 +207,7 @@
                     "_token": CSRF_TOKEN
                 },
                 dataType: "json",
-                success: function(response) {
+                success: function (response) {
                     $('#tahshil_id').html(response);
 
                 }

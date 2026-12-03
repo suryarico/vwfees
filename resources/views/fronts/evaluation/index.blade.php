@@ -40,15 +40,15 @@
                                         brandName="{!! $cat->title !!}" brandId="{{ $cat->id }}">
 
                                         <div class="brand-log">
-                                            <?php if (isset($cat->logo)) { ?>
+                                            <?php    if (isset($cat->logo)) { ?>
                                             @if ($cat->logo != '')
-                                                <?php
+                                                                        <?php
                                                 $file = explode('/', $cat->logo);
                                                 $fileurl = $file['2']; ?>
-                                                <img src="{{ env('APP_URL') }}/storage/app/public/upload/<?php echo $fileurl; ?>"
-                                                    alt="{!! $cat->title !!}">
+                                                                        <img src="{{ env('APP_URL') }}/storage/app/public/upload/<?php            echo $fileurl; ?>"
+                                                                            alt="{!! $cat->title !!}">
                                             @endif
-                                            <?php } ?>
+                                            <?php    } ?>
 
                                         </div>
                                         <p>{!! $cat->title !!}</p>
@@ -72,8 +72,7 @@
                             <a id="modelButton" data-step-action="next" style="display: none;"></a>
                             {{-- <div class="col-sm-12 mb-5">
                                 <button data-step-action="prev" class="step-btn btn back-btn rounded-4 mt-4"><img
-                                        src="{{ asset('public/front/images/icons/back-arrow.svg') }}"
-                                        alt="back">Back</button>
+                                        src="{{ asset('front/images/icons/back-arrow.svg') }}" alt="back">Back</button>
                             </div> --}}
                         </div>
                     </div>
@@ -94,8 +93,7 @@
                             <?php } ?>
                             {{-- <div class="col-sm-12 mb-5">
                                 <button data-step-action="prev" class="step-btn btn back-btn rounded-4 mt-4"><img
-                                        src="{{ asset('public/front/images/icons/back-arrow.svg') }}"
-                                        alt="back">Back</button>
+                                        src="{{ asset('front/images/icons/back-arrow.svg') }}" alt="back">Back</button>
                             </div> --}}
 
 
@@ -142,8 +140,7 @@
                         <button class="step-btn btn checkbtn knowmore-btn p-2 shadow checkLocation">Proceed</button>
                         {{-- <div class="col-sm-12 mb-5">
                             <button data-step-action="prev" class="step-btn btn back-btn rounded-4 mt-4"><img
-                                    src="{{ asset('public/front/images/icons/back-arrow.svg') }}"
-                                    alt="back">Back</button>
+                                    src="{{ asset('front/images/icons/back-arrow.svg') }}" alt="back">Back</button>
                         </div> --}}
 
                     </div>
@@ -165,8 +162,8 @@
                                         ownerId="{{ $o->id }}" ownerTitle="{{ $o->title }}">
                                         <p>{{ $o->title }}</p>
                                         <div class="owner-img">
-                                            <img src="{{ asset('public/front/images/icons/owner' . $o->id . '.webp') }}"
-                                                class="" alt="1st owner">
+                                            <img src="{{ asset('front/images/icons/owner' . $o->id . '.webp') }}" class=""
+                                                alt="1st owner">
                                         </div>
                                     </button>
                                 </div>
@@ -179,8 +176,7 @@
                             {{--
                             <div class="col-sm-12 mb-5">
                                 <button data-step-action="prev" class="step-btn btn back-btn rounded-4 mt-4"><img
-                                        src="{{ asset('public/front/images/icons/back-arrow.svg') }}"
-                                        alt="back">Back</button>
+                                        src="{{ asset('front/images/icons/back-arrow.svg') }}" alt="back">Back</button>
                             </div> --}}
 
                         </div>
@@ -203,8 +199,7 @@
                             <?php } ?>
                             {{-- <div class="col-sm-12">
                                 <button data-step-action="prev" class="step-btn btn back-btn rounded-4 mt-4"><img
-                                        src="{{ asset('public/front/images/icons/back-arrow.svg') }}"
-                                        alt="back">Back</button>
+                                        src="{{ asset('front/images/icons/back-arrow.svg') }}" alt="back">Back</button>
                             </div> --}}
 
 
@@ -223,8 +218,8 @@
                                         class="inner-btn shadow-sm step-btn p-2 bg-white border border-grey rounded-3 text-center sengine"
                                         enginevalue="76-100% (Very Good)">
                                         <div class="engine-img">
-                                            <img src="{{ asset('public/front/images/icons/EngineVeryGood.svg') }}"
-                                                class="" alt=" ">
+                                            <img src="{{ asset('front/images/icons/EngineVeryGood.svg') }}" class=""
+                                                alt=" ">
                                         </div>
                                         <p>76-100% (Very Good)</p>
                                     </button>
@@ -234,8 +229,7 @@
                                         class="inner-btn shadow-sm step-btn p-2 bg-white border border-grey rounded-3 text-center sengine"
                                         enginevalue="51-75% (Good)">
                                         <div class="engine-img">
-                                            <img src="{{ asset('public/front/images/icons/EngineGood.svg') }}"
-                                                class="" alt=" ">
+                                            <img src="{{ asset('front/images/icons/EngineGood.svg') }}" class="" alt=" ">
                                         </div>
                                         <p>51-75% (Good)</p>
                                     </button>
@@ -245,8 +239,7 @@
                                         class="inner-btn shadow-sm step-btn p-2 bg-white border border-grey rounded-3 text-center sengine"
                                         enginevalue="26-50% (Average)">
                                         <div class="engine-img">
-                                            <img src="{{ asset('public/front/images/icons/EngineAverage.svg') }}"
-                                                class="" alt=" ">
+                                            <img src="{{ asset('front/images/icons/EngineAverage.svg') }}" class="" alt=" ">
                                         </div>
                                         <p>26-50% (Average)</p>
                                     </button>
@@ -257,8 +250,7 @@
                                         class="inner-btn shadow-sm step-btn p-2 bg-white border border-grey rounded-3 text-center sengine"
                                         enginevalue="0-25% (Poor)">
                                         <div class="engine-img">
-                                            <img src="{{ asset('public/front/images/icons/EnginePoor.svg') }}"
-                                                class="" alt=" ">
+                                            <img src="{{ asset('front/images/icons/EnginePoor.svg') }}" class="" alt=" ">
                                         </div>
                                         <p>0-25% (Poor)</p>
                                     </button>
@@ -273,14 +265,12 @@
                                         class="inner-btn step-btn p-2 bg-white border border-grey rounded-3 text-center checkengine"
                                         tyrevalue="76-100% (Very Good)" ttype="vgood">
                                         <div class="engine-img">
-                                            <img src="{{ asset('public/front/images/icons/TyreVeryGood.svg') }}"
-                                                class="" alt=" ">
+                                            <img src="{{ asset('front/images/icons/TyreVeryGood.svg') }}" class="" alt=" ">
                                         </div>
                                         <p>76-100% (Very Good)</p>
                                     </button>
-                                    <button data-step-action="next" id="vgood"
-                                        class="inner-btn step-btn  styre hidden-btn" tyrevalue="76-100% (Very Good)"
-                                        style="display: none;">
+                                    <button data-step-action="next" id="vgood" class="inner-btn step-btn  styre hidden-btn"
+                                        tyrevalue="76-100% (Very Good)" style="display: none;">
                                     </button>
                                 </div>
                                 <div class="col-lg-2 col-md-4 col-6 g-2">
@@ -288,14 +278,12 @@
                                         class="inner-btn step-btn p-2 shadow-sm bg-white border border-grey rounded-3 text-center checkengine"
                                         tyrevalue="51-75% (Good)" ttype="good">
                                         <div class="engine-img">
-                                            <img src="{{ asset('public/front/images/icons/TyreGood.svg') }}"
-                                                class="" alt=" ">
+                                            <img src="{{ asset('front/images/icons/TyreGood.svg') }}" class="" alt=" ">
                                         </div>
                                         <p>51-75% (Good)</p>
                                     </button>
-                                    <button data-step-action="next" id="good"
-                                        class="inner-btn step-btn  styre hidden-btn" tyrevalue="51-75% (Good)"
-                                        style="display: none;">
+                                    <button data-step-action="next" id="good" class="inner-btn step-btn  styre hidden-btn"
+                                        tyrevalue="51-75% (Good)" style="display: none;">
                                     </button>
                                 </div>
 
@@ -304,8 +292,7 @@
                                         class="inner-btn step-btn p-2 shadow-sm bg-white border border-grey rounded-3 text-center checkengine"
                                         tyrevalue="26-50% (Average)" ttype="average">
                                         <div class="engine-img">
-                                            <img src="{{ asset('public/front/images/icons/TyreAverage.svg') }}"
-                                                class="" alt=" ">
+                                            <img src="{{ asset('front/images/icons/TyreAverage.svg') }}" class="" alt=" ">
                                         </div>
                                         <p>26-50% (Average)</p>
                                     </button>
@@ -320,21 +307,18 @@
                                         class="inner-btn step-btn p-2 shadow-sm bg-white border border-grey rounded-3 text-center checkengine"
                                         tyrevalue="0-25% (Poor)" ttype="poor">
                                         <div class="engine-img">
-                                            <img src="{{ asset('public/front/images/icons/TyrePoor.svg') }}"
-                                                class="" alt=" ">
+                                            <img src="{{ asset('front/images/icons/TyrePoor.svg') }}" class="" alt=" ">
                                         </div>
                                         <p>0-25% (Poor)</p>
                                     </button>
-                                    <button data-step-action="next" id="poor"
-                                        class="inner-btn step-btn  styre hidden-btn" tyrevalue="26-50% (Average)"
-                                        style="display: none;">
+                                    <button data-step-action="next" id="poor" class="inner-btn step-btn  styre hidden-btn"
+                                        tyrevalue="26-50% (Average)" style="display: none;">
                                     </button>
                                 </div>
                                 {{-- <div class="col-sm-12 mb-5">
-                                        <button data-step-action="prev" class="step-btn btn back-btn rounded-4 mt-4"><img
-                                                src="{{ asset('public/front/images/icons/back-arrow.svg') }}"
-                                                alt="back">Back</button>
-                                    </div> --}}
+                                    <button data-step-action="prev" class="step-btn btn back-btn rounded-4 mt-4"><img
+                                            src="{{ asset('front/images/icons/back-arrow.svg') }}" alt="back">Back</button>
+                                </div> --}}
 
 
                             </div>
@@ -358,8 +342,8 @@
                                         <img src="" class="img-fluid" id="showfrontSide">
                                         <div id="iconfrontSide">
 
-                                            <img src="{{ asset('public/front/images/icons/tractor-front-icon.webp') }}"
-                                                class="" alt="">
+                                            <img src="{{ asset('front/images/icons/tractor-front-icon.webp') }}" class=""
+                                                alt="">
                                         </div>
                                         <p> Front Side</p>
                                     </div>
@@ -374,8 +358,8 @@
                                     <div class="">
                                         <img src="" class="img-fluid" id="showbackSide">
                                         <div id="iconbackSide">
-                                            <img src="{{ asset('public/front/images/icons/tractor-back-icon.webp') }}"
-                                                class="" alt="">
+                                            <img src="{{ asset('front/images/icons/tractor-back-icon.webp') }}" class=""
+                                                alt="">
                                         </div>
                                         <p>Back Side</p>
                                     </div>
@@ -390,8 +374,8 @@
                                     <div class="">
                                         <img src="" class="img-fluid" id="showleftSide">
                                         <div id="iconleftSide">
-                                            <img src="{{ asset('public/front/images/icons/tractor-left-icon.webp') }}"
-                                                class="" alt="">
+                                            <img src="{{ asset('front/images/icons/tractor-left-icon.webp') }}" class=""
+                                                alt="">
                                         </div>
                                         <p>Left Side</p>
                                     </div>
@@ -406,8 +390,8 @@
                                     <div class="">
                                         <img src="" class="img-fluid" id="showrightSide">
                                         <div id="iconrightSide">
-                                            <img src="{{ asset('public/front/images/icons/tractor-right-icon.webp') }}"
-                                                class="" alt="">
+                                            <img src="{{ asset('front/images/icons/tractor-right-icon.webp') }}" class=""
+                                                alt="">
                                         </div>
                                         <p>Right Side</p>
                                     </div>
@@ -423,11 +407,10 @@
                                 class="btn checkbtn knowmore-btn mt-3 p-2">Next</button>
                             {{--
 
-                        <div class="col-sm-12 mb-5">
-                            <button data-step-action="prev" class="step-btn btn back-btn rounded-4 mt-4"><img
-                                    src="{{ asset('public/front/images/icons/back-arrow.svg') }}"
-                                    alt="back">Back</button>
-                        </div> --}}
+                            <div class="col-sm-12 mb-5">
+                                <button data-step-action="prev" class="step-btn btn back-btn rounded-4 mt-4"><img
+                                        src="{{ asset('front/images/icons/back-arrow.svg') }}" alt="back">Back</button>
+                            </div> --}}
 
                         </div>
                     </div>
@@ -588,17 +571,17 @@
         </div>
     </div>
 
-    <script src="{{ asset('public/front/js/jquery-steps.js') }}"></script>
+    <script src="{{ asset('front/js/jquery-steps.js') }}"></script>
     <script type="text/javascript">
-        $('#mobileOtp').keyup(function() {
+        $('#mobileOtp').keyup(function () {
             if ($("#mobileOtp").val() != "") {
                 $(".otperror").hide();
             }
         });
-        $("#uploadImages").on("click", function() {
+        $("#uploadImages").on("click", function () {
             var imageError = 0;
             if ($("#frontSide").val() == "" && $("#backSide").val() == "" && $("#leftSide").val() == "" && $(
-                    "#rightSide").val() == "") {
+                "#rightSide").val() == "") {
                 var imageError = 1;
                 //return false;
             } else {
@@ -640,12 +623,12 @@
         });
 
         $('#demo').steps({
-            onFinish: function() {
+            onFinish: function () {
                 alert('Wizard Completed');
             }
         });
         $("#LocationDone").hide();
-        $(".checkLocation").on('click', function() {
+        $(".checkLocation").on('click', function () {
             var error = 0;
             if ($("#state_id").val() == "") {
                 //alert()
@@ -681,19 +664,19 @@
             }
         });
 
-        $(function() {
+        $(function () {
             // $(".inner-btn").click(function() {
             //     // $(this).addClass("active-step");
             // });
-            $(".editStart").click(function() {
+            $(".editStart").click(function () {
                 $(".brandFirst").click();
                 //$('#steps').scrollLeft = 10;
                 //$('#steps').scrollLeft($('#steps').scrollLeft() - 20);
                 $(".brandFirst").focus()
             });
         });
-        $(function() {
-            $('.step-steps li').click(function(event) {
+        $(function () {
+            $('.step-steps li').click(function (event) {
                 event.preventDefault();
                 $('.step-steps li.active').animate({
                     scrollLeft: "+=50px"
@@ -702,20 +685,20 @@
 
 
 
-            $(document).on('click', 'inner-btn', function() {
+            $(document).on('click', 'inner-btn', function () {
                 $('html, body').animate({
                     scrollTop: $('html, body').offset().top,
                 });
             });
         });
-        $(document).on('click', '.inner-btn', function() {
+        $(document).on('click', '.inner-btn', function () {
             document.getElementById('steps').scrollLeft += 20;
         });
 
-        $(document).on('click', '.step-steps li', function() {
+        $(document).on('click', '.step-steps li', function () {
             document.getElementById('steps').scrollLeft -= 60;
         });
-        $("#editDetail").click(function() {
+        $("#editDetail").click(function () {
             document.getElementById('steps').scrollLeft -= 60;
         });
         // $(".active").click(function() {
@@ -729,7 +712,7 @@
         }
     </script>
     <script>
-        $(document).on("click", ".sbrand", function(e) {
+        $(document).on("click", ".sbrand", function (e) {
             $(".sbrand").removeClass("active-step");
             $(this).addClass("active-step");
             e.preventDefault();
@@ -748,7 +731,7 @@
         });
 
 
-        $(document).on("click", ".syear", function(e) {
+        $(document).on("click", ".syear", function (e) {
             e.preventDefault();
             // alert($(this).attr("brandName"));
             //alert($(this).attr("brandId"));
@@ -781,12 +764,12 @@
 
                 },
                 dataType: "json",
-                success: function(response) {
+                success: function (response) {
                     $('#modelList').html(response);
                 }
             });
         }
-        $(document).on('click', '#modelList .getModelId', function() {
+        $(document).on('click', '#modelList .getModelId', function () {
             // alert($(this).attr("model_id"));
             var model_id = $(this).attr("model_id");
             var modelName = $(this).attr("modelName");
@@ -801,7 +784,7 @@
                 scrollTop: $('html, body').offset().top,
             });
         });
-        $(document).on('click', '.sowner', function() {
+        $(document).on('click', '.sowner', function () {
             // alert($(this).attr("model_id"));
             $(".sowner").removeClass("active-step");
             var owner_id = $(this).attr("ownerId");
@@ -813,7 +796,7 @@
             $(this).addClass("active-step");
 
         });
-        $(document).on('click', '.shour', function() {
+        $(document).on('click', '.shour', function () {
             // alert($(this).attr("model_id"));
             $(".shour").removeClass("active-step");
             var hour_id = $(this).attr("hourId");
@@ -825,7 +808,7 @@
             $(this).addClass("active-step");
 
         });
-        $(document).on('click', '.sengine', function() {
+        $(document).on('click', '.sengine', function () {
             // alert($(this).attr("model_id"));
             var engine = $(this).attr("enginevalue");
             $("#fengine").val(engine)
@@ -835,7 +818,7 @@
             $(".sengine").removeClass("active-step");
             $(this).addClass("active-step");
         });
-        $(document).on('click', '.checkengine', function() {
+        $(document).on('click', '.checkengine', function () {
             $(".checkengine").removeClass("active-step");
             var enginValue = $("#fengine").val();
             if (enginValue != "") {
@@ -847,7 +830,7 @@
                 $(".engineerror").show();
             }
         });
-        $(document).on('click', '.styre', function() {
+        $(document).on('click', '.styre', function () {
             // alert($(this).attr("model_id"));
             var tyre = $(this).attr("tyrevalue");
             $("#ftyre").val(tyre)
@@ -857,8 +840,8 @@
         });
     </script>
     <script>
-        $(document).ready(function() {
-            $('#state_id').on('change', function() {
+        $(document).ready(function () {
+            $('#state_id').on('change', function () {
                 $(".stateerror").hide();
                 var state_id = $(this).val();
                 var stateDetails = $("#state_id option:selected").text();
@@ -875,7 +858,7 @@
 
                     },
                     dataType: "json",
-                    success: function(response) {
+                    success: function (response) {
                         $('#district_id').html(response);
                         $("#fstate_id").val(state_id)
                         // $("#stateDetails").html(stateDetails)
@@ -886,7 +869,7 @@
                     }
                 });
             });
-            $('#district_id').on('change', function() {
+            $('#district_id').on('change', function () {
                 $('#tahshil_id').html("<option value=''> Select Tehsil</option>");
                 $(".districterror").hide();
                 var district_id = $(this).val();
@@ -906,7 +889,7 @@
 
                     },
                     dataType: "json",
-                    success: function(response) {
+                    success: function (response) {
                         $('#tahshil_id').html(response);
 
                         $("#districtDetails").html(districtDetails)
@@ -932,7 +915,7 @@
 
             });
 
-            $('#tahshil_id').on('change', function() {
+            $('#tahshil_id').on('change', function () {
                 $(".tahshilerror").hide();
                 var tahshil_id = $(this).val();
                 if (tahshil_id != "") {
@@ -964,7 +947,7 @@
         $("#showbackSide").hide();
         $("#showleftSide").hide();
         $("#showrightSide").hide();
-        $("#frontSide").on("change", function(event) {
+        $("#frontSide").on("change", function (event) {
             let fileInputElement = document.getElementById('ffrontSide');
             fileInputElement.files = event.target.files;
             var image = document.getElementById('showfrontSide');
@@ -973,7 +956,7 @@
             $("#showfrontSide").show();
             $('.imageerror').hide();
         });
-        $("#backSide").on("change", function(event) {
+        $("#backSide").on("change", function (event) {
             let fileInputElement = document.getElementById('fbackSide');
             fileInputElement.files = event.target.files;
             var image = document.getElementById('showbackSide');
@@ -982,7 +965,7 @@
             $("#showbackSide").show();
             $('.imageerror').hide();
         });
-        $("#leftSide").on("change", function(event) {
+        $("#leftSide").on("change", function (event) {
             let fileInputElement = document.getElementById('fleftSide');
             fileInputElement.files = event.target.files;
             var image = document.getElementById('showleftSide');
@@ -991,7 +974,7 @@
             $("#showleftSide").show();
             $('.imageerror').hide();
         });
-        $("#rightSide").on("change", function(event) {
+        $("#rightSide").on("change", function (event) {
             let fileInputElement = document.getElementById('frightSide');
             fileInputElement.files = event.target.files;
             var image = document.getElementById('showrightSide');
@@ -1001,7 +984,7 @@
             $('.imageerror').hide();
         });
 
-        $('.Number').keypress(function(e) {
+        $('.Number').keypress(function (e) {
             var arr = [];
             var kk = e.which;
 
@@ -1011,7 +994,7 @@
             if (!(arr.indexOf(kk) >= 0))
                 e.preventDefault();
         });
-        $(document).on("click", "#sendOtp", function(e) {
+        $(document).on("click", "#sendOtp", function (e) {
             $(".close-steps").hide();
             var mobileNumber = $("#mobileNumber").val();
             var phone_pattern = /^(0|91)?[6-9][0-9]{9}$/;
@@ -1043,7 +1026,7 @@
 
                 },
                 dataType: "json",
-                success: function(response) {
+                success: function (response) {
                     $("#mobileNumber").hide();
                     $("#mNumber").html(mobileNumber);
                     //$("#checkEvaluate").show();
@@ -1053,7 +1036,7 @@
             });
         });
 
-        $(document).on("click", "#changeMobile", function(e) {
+        $(document).on("click", "#changeMobile", function (e) {
             $("#evaluate").hide();
             //$("#checkEvaluate").hide();
             $("#mobileNumber").show();
@@ -1066,7 +1049,7 @@
             document.getElementById('editTractorDetails').style.display = "block";
             $(".close-steps").show();
         });
-        $(document).on("click", "#checkEvaluate", function(e) {
+        $(document).on("click", "#checkEvaluate", function (e) {
 
             var mobileNumber = $("#mobileNumber").val();
             var mobileOtp = $("#mobileOtp").val();
@@ -1086,7 +1069,7 @@
 
                     },
                     dataType: "json",
-                    success: function(response) {
+                    success: function (response) {
                         //alert(response);
                         if (response == "succcess") {
                             $("#userMobile").val(mobileNumber);

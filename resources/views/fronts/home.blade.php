@@ -13,13 +13,13 @@
                         <a href="{{ route('evaluation') }}">
                             <div class="row">
                                 <div class="col-sm-4 col-md-4 col-lg-4">
-                                    <img src="{{ asset('public/front/images/icons/online-evaluation.webp') }}"
+                                    <img src="{{ asset('front/images/icons/online-evaluation.webp') }}"
                                         class="img-fluid evaluation-icon" alt="Online Evaluation">
                                 </div>
                                 <div class="col-sm-8 col-md-8 col-lg-8">
                                     <h2>Online Evaluation</h2>
                                     <p>Just follow some steps, and done! </p>
-                                    Evaluate Now <img src="{{ asset('public/front/images/icons/right-arrow.svg') }}"
+                                    Evaluate Now <img src="{{ asset('front/images/icons/right-arrow.svg') }}"
                                         class="img-fluid" alt="Online Evaluation">
 
                                 </div>
@@ -35,13 +35,13 @@
                         <a href="{{ route('freedoorstepevaluation') }}">
                             <div class="row">
                                 <div class="col-sm-4 col-md-4 col-lg-4">
-                                    <img src="{{ asset('public/front/images/icons/free-doorstep.webp') }}"
+                                    <img src="{{ asset('front/images/icons/free-doorstep.webp') }}"
                                         class="img-fluid evaluation-icon" alt="Free Doorstep Evaluation">
                                 </div>
                                 <div class="col-sm-8 col-md-8 col-lg-8">
                                     <h2>Free Doorstep Evaluation</h2>
                                     <p>From the comfort of your home</p>
-                                    Schedule Now <img src="{{ asset('public/front/images/icons/right-arrow.svg') }}"
+                                    Schedule Now <img src="{{ asset('front/images/icons/right-arrow.svg') }}"
                                         class="img-fluid" alt="Schedule Now">
 
                                 </div>
@@ -59,11 +59,11 @@
                                 <div class="col-sm-8 col-md-8 col-8">
                                     <h2>Personal Loan</h2>
                                     <p>Get loan within 24 Hours</p>
-                                    Apply Now <img src="{{ asset('public/front/images/icons/right-arrow.svg') }}"
-                                        class="img-fluid" alt="Apply Now ">
+                                    Apply Now <img src="{{ asset('front/images/icons/right-arrow.svg') }}" class="img-fluid"
+                                        alt="Apply Now ">
                                 </div>
                                 <div class="col-sm-4 col-md-4 col-4 float-start">
-                                    <img src="{{ asset('public/front/images/icons/personal-loan.webp') }}"
+                                    <img src="{{ asset('front/images/icons/personal-loan.webp') }}"
                                         class="img-fluid evaluation-icon" alt="Personal Loan">
                                 </div>
                             </div>
@@ -129,8 +129,8 @@
                                         <span class="input-group-text border-end-0 shadow-sm" id="LoanAmount"> Months
                                         </span>
                                     </div>
-                                    <input id="months" type="text" class="form-control border-start-0 shadow-sm"
-                                        value="36" placeholder="12">
+                                    <input id="months" type="text" class="form-control border-start-0 shadow-sm" value="36"
+                                        placeholder="12">
 
                                 </div>
                             </div>
@@ -309,28 +309,27 @@
             <div class="accordion accordion-flush" id="accordionFlushExample">
                 <?php $show = 0; ?>
                 @foreach ($faqs as $cat)
-                    <?php
+                            <?php
                     if ($show == 0) {
                         $show = 'show';
                     } else {
                         $show = '';
                     }
-                    ?>
-                    <div class="accordion-item mb-2">
-                        <h2 class="accordion-header" id="flush-headingOne">
-                            <button class="accordion-button collapsed rounded-sm" type="button"
-                                data-bs-toggle="collapse" data-bs-target="#flush-collapse{{ $cat->id }}"
-                                aria-expanded="false" aria-controls="flush-collapseOne">
-                                {!! $cat->question !!}
-                            </button>
-                        </h2>
-                        <div id="flush-collapse{{ $cat->id }}"
-                            class="accordion-collapse collapse  <?php echo $show; ?>" aria-labelledby="flush-headingOne"
-                            data-bs-parent="#accordionFlushExample">
-                            <div class="accordion-body pt-0">{!! $cat->answer !!} </div>
-                        </div>
-                    </div>
-                    <?php $show = 1; ?>
+                                    ?>
+                            <div class="accordion-item mb-2">
+                                <h2 class="accordion-header" id="flush-headingOne">
+                                    <button class="accordion-button collapsed rounded-sm" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#flush-collapse{{ $cat->id }}" aria-expanded="false"
+                                        aria-controls="flush-collapseOne">
+                                        {!! $cat->question !!}
+                                    </button>
+                                </h2>
+                                <div id="flush-collapse{{ $cat->id }}" class="accordion-collapse collapse  <?php    echo $show; ?>"
+                                    aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
+                                    <div class="accordion-body pt-0">{!! $cat->answer !!} </div>
+                                </div>
+                            </div>
+                            <?php    $show = 1; ?>
                 @endforeach
             </div>
         </div>
@@ -338,9 +337,9 @@
 
 
 
-        <script src="{{ asset('public/front/js/jquery.carousel.js') }}"></script>
+        <script src="{{ asset('front/js/jquery.carousel.js') }}"></script>
         <script>
-            $(window).load(function() {
+            $(window).load(function () {
 
                 $("#testimonail").rcbrand({
                     visibleItems: 2,
@@ -409,13 +408,13 @@
             });
         </script>
         <script>
-            $(document).on('click', '#btnClick', function() {
+            $(document).on('click', '#btnClick', function () {
                 // alert("button is clicked");
                 $("#checkEmi").hide();
                 calculateEMI();
                 $("#checkEmi").show();
             });
-            $("#checkemibtn").on("click", function() {
+            $("#checkemibtn").on("click", function () {
 
                 $("#checkEmi").hide();
                 calculateEMI();
@@ -423,11 +422,11 @@
             });
 
             previousValue = 0;
-            $(function() {
+            $(function () {
 
                 calculateEMI();
 
-                $(window).keydown(function(event) {
+                $(window).keydown(function (event) {
                     if (event.keyCode == 13) { // enter key
                         event.preventDefault();
                         return false;
@@ -436,16 +435,16 @@
                             .keyCode)) { // function Keys
                         return true;
                     } else if ([8, 9, 27, 37, 38, 39, 40, 127].includes(event
-                            .keyCode
-                        )) { // backspace, tab, escape, left, up, right, bottom key, delete
+                        .keyCode
+                    )) { // backspace, tab, escape, left, up, right, bottom key, delete
                         return true;
                     } else if (event.ctrlKey || event.altKey || event.metaKey) {
                         return true;
                     }
 
                     if (![48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 96, 97, 98, 99, 100, 101, 102,
-                            103, 104, 105
-                        ]
+                        103, 104, 105
+                    ]
                         .includes(event.keyCode)) { // number range
                         event.preventDefault();
                         return false;
@@ -464,7 +463,7 @@
                 var LoanTenure = document.getElementById("months").value;
 
                 if ([0, ''].includes(totalAmount) || [0, ''].includes(InterestRate) || [0, ''].includes(
-                        LoanTenure)) {
+                    LoanTenure)) {
                     $.notify({
                         message: "Please Fill Details"
                     }, {
@@ -504,4 +503,4 @@
 
             };
         </script>
-    @endsection
+@endsection

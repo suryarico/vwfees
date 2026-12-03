@@ -38,7 +38,7 @@
                                                 </button>
                                             </div>
                                             {{-- <!--  <div class="col-sm-4">
-                                                            <a href="{{ asset('public/tractor.csv') }}" target="_BLANK"> <button class="btn btn-warning"> <i class="fa fa-download icon-white"><span></i> Download Upload Format </span> </button> </a>
+                                                            <a href="{{ asset('tractor.csv') }}" target="_BLANK"> <button class="btn btn-warning"> <i class="fa fa-download icon-white"><span></i> Download Upload Format </span> </button> </a>
                                     </div>
                                     --> --}}
                                         </div>

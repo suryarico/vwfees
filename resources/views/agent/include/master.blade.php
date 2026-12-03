@@ -11,40 +11,41 @@
   <title>Cogent E-services | CogentKB </title>
 
   <!-- Bootstrap -->
-  <link href="{{asset('public/vendors/bootstrap/dist/css/bootstrap.min.css')}}" rel="stylesheet">
+  <link href="{{asset('vendors/bootstrap/dist/css/bootstrap.min.css')}}" rel="stylesheet">
   <!-- Font Awesome -->
-  <link href="{{asset('public/vendors/font-awesome/css/font-awesome.min.css')}}" rel="stylesheet">
+  <link href="{{asset('vendors/font-awesome/css/font-awesome.min.css')}}" rel="stylesheet">
   <!-- NProgress -->
-  <link href="{{asset('public/vendors/nprogress/nprogress.css')}}" rel="stylesheet">
+  <link href="{{asset('vendors/nprogress/nprogress.css')}}" rel="stylesheet">
   <!-- Animate.css -->
-  <link href="{{asset('public/vendors/animate.css/animate.min.css')}}" rel="stylesheet">
-  <link href="{{asset('public/css/select2.min.css')}}" rel="stylesheet" />
+  <link href="{{asset('vendors/animate.css/animate.min.css')}}" rel="stylesheet">
+  <link href="{{asset('css/select2.min.css')}}" rel="stylesheet" />
 
   <!-- Custom Theme Style -->
-  <link href="{{asset('public/vendors/bootstrap-datetimepicker/build/css/bootstrap-datetimepicker.css')}}" rel="stylesheet">
-  <link rel="stylesheet" href="{{asset('public/css/jquery.dataTables.min.css')}}">
-  <link rel="stylesheet" href="{{asset('public/css/buttons.dataTables.min.css')}}">
-  <link href="{{asset('public/build/css/custom.css')}}" rel="stylesheet">
-  <script src="{{asset('public/vendors/jquery/dist/jquery.min.js')}}"></script>
+  <link href="{{asset('vendors/bootstrap-datetimepicker/build/css/bootstrap-datetimepicker.css')}}" rel="s
+   tylesheet">
+  <link rel="stylesheet" href="{{asset('css/jquery.dataTables.min.css')}}">
+  <link rel="stylesheet" href="{{asset('css/buttons.dataTables.min.css')}}">
+  <link href="{{asset('build/css/custom.css')}}" rel="stylesheet">
+  <script src="{{asset('vendors/jquery/dist/jquery.min.js')}}"></script>
   <!-- Bootstrap -->
-  <script src="{{asset('public/vendors/bootstrap/dist/js/bootstrap.min.js')}}"></script>
+  <script src="{{asset('vendors/bootstrap/dist/js/bootstrap.min.js')}}"></script>
 
 
   <!-- Datatables -->
-  <script src="{{asset('public/js/jquery.dataTables.min.js')}}"></script>
-  <script src="{{asset('public/js/dataTables.buttons.min.js')}}"></script>
-  <script src="{{asset('public/js/jszip.min.js')}}"></script>
-  <script src="{{asset('public/js/buttons.html5.min.js')}}"></script>
+  <script src="{{asset('js/jquery.dataTables.min.js')}}"></script>
+  <script src="{{asset('js/dataTables.buttons.min.js')}}"></script>
+  <script src="{{asset('js/jszip.min.js')}}"></script>
+  <script src="{{asset('js/buttons.html5.min.js')}}"></script>
   <!-- NProgress -->
-  <script src="{{asset('public/vendors/nprogress/nprogress.js')}}"></script>
+  <script src="{{asset('vendors/nprogress/nprogress.js')}}"></script>
 
-  <script src="{{asset('public/js/jquery.validate.min.js')}}"></script>
+  <script src="{{asset('js/jquery.validate.min.js')}}"></script>
 
   <!-- pNotify -->
 
-  <link href="{{asset('public/vendors/pnotify/dist/pnotify.css')}}" rel="stylesheet">
-  <link href="{{asset('public/vendors/pnotify/dist/pnotify.buttons.css')}}" rel="stylesheet">
-  <link href="{{asset('public/vendors/pnotify/dist/pnotify.nonblock.css')}}" rel="stylesheet">
+  <link href="{{asset('vendors/pnotify/dist/pnotify.css')}}" rel="stylesheet">
+  <link href="{{asset('vendors/pnotify/dist/pnotify.buttons.css')}}" rel="stylesheet">
+  <link href="{{asset('vendors/pnotify/dist/pnotify.nonblock.css')}}" rel="stylesheet">
 
   <style>
     .error {

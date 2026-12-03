@@ -73,7 +73,7 @@
                 <div class="mt-1 mb-1 evaluations">
                     <h3 class="pt-2 mb-1">Evaluation </h3>
                     <p>Rcommended price</p>
-                    <img src="{{ asset('public/front/images/icons/recommended-price.svg') }}" class="img-fluid"
+                    <img src="{{ asset('front/images/icons/recommended-price.svg') }}" class="img-fluid"
                         alt="Rcommended price">
                     <div class="row">
                         <div class="col-lg-6 col-md-6 col-6 text-center est-price">

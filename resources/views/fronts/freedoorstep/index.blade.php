@@ -62,8 +62,8 @@
                 <div class="step2" id="step2" style="display: none;">
                     <div class="mt-2 mb-2">
                         <div class="otpsend mt-2 mb-3">
-                            OTP has been sent to <span id="mNumber"></span><a href="javascript:void(0)"
-                                onclick="backOTP()" id="changeMobile">Edit</a>
+                            OTP has been sent to <span id="mNumber"></span><a href="javascript:void(0)" onclick="backOTP()"
+                                id="changeMobile">Edit</a>
                         </div>
 
                         <input type="text" maxlength="4" id="mobileOtp" class="form-control Number"
@@ -72,8 +72,7 @@
                         <div class="text-end otpsend mt-2">Didn’t receive? please wait for 52 sec...</br>
                             <a href="javascript:void(0)">Resend OTP</a>
                         </div>
-                        <input type="button" id="checkEvaluate" value="Submit"
-                            class="btn checkbtn knowmore-btn mt-4 p-2" />
+                        <input type="button" id="checkEvaluate" value="Submit" class="btn checkbtn knowmore-btn mt-4 p-2" />
                     </div>
                 </div>
                 <button type="button" id="getOTP" class="btn checkbtn knowmore-btn mt-4 p-2">Get OTP </button>
@@ -86,24 +85,24 @@
 
 
 
-    <script src="{{ asset('public/front/js/jquery-steps.js') }}"></script>
+    <script src="{{ asset('front/js/jquery-steps.js') }}"></script>
     <script type="text/javascript">
-        $('#fullName').keyup(function() {
+        $('#fullName').keyup(function () {
             if ($("#fullName").val() != "") {
                 $(".nameerror").hide();
             }
         });
-        $('#panNumber').keyup(function() {
+        $('#panNumber').keyup(function () {
             if ($("#panNumber").val() != "") {
                 $(".panNumbererror").hide();
             }
         });
-        $('#mobileNumber').keyup(function() {
+        $('#mobileNumber').keyup(function () {
             if ($("#mobileNumber").val() != "") {
                 $(".mobileerror").hide();
             }
         });
-        $('.Number').keypress(function(e) {
+        $('.Number').keypress(function (e) {
             var arr = [];
             var kk = e.which;
 
@@ -114,13 +113,13 @@
                 e.preventDefault();
         });
         $('#demo').steps({
-            onFinish: function() {
+            onFinish: function () {
                 alert('Wizard Completed');
             }
         });
 
-        $(function() {
-            $(".inner-btn").click(function() {
+        $(function () {
+            $(".inner-btn").click(function () {
                 $(this).addClass("active-step");
             });
         });
@@ -132,7 +131,7 @@
         //   });
         // });
 
-        $(".search-icn").click(function() {
+        $(".search-icn").click(function () {
             $(".search-input").toggleClass("active").focus;
             $(this).toggleClass("animate");
             $(".search-input").val("");
@@ -151,7 +150,7 @@
         }
 
 
-        $("#getOTP").on('click', function() {
+        $("#getOTP").on('click', function () {
             var error = 0;
             if ($("#fullName").val() == "") {
                 error = 1;
@@ -233,7 +232,7 @@
 
                     },
                     dataType: "json",
-                    success: function(response) {
+                    success: function (response) {
                         nextOTP();
                         $("#mNumber").html(mobileNumber);
                         //$("#checkEvaluate").show();
@@ -247,8 +246,8 @@
     </script>
 
     <script>
-        $(document).ready(function() {
-            $('#state_id').on('change', function() {
+        $(document).ready(function () {
+            $('#state_id').on('change', function () {
                 $(".stateerror").hide();
                 var state_id = $(this).val();
                 var stateDetails = $("#state_id option:selected").text();
@@ -265,7 +264,7 @@
 
                     },
                     dataType: "json",
-                    success: function(response) {
+                    success: function (response) {
                         $('#district_id').html(response);
                         $("#fstate_id").val(state_id)
                         $("#stateDetails").html(stateDetails)
@@ -274,7 +273,7 @@
                     }
                 });
             });
-            $('#district_id').on('change', function() {
+            $('#district_id').on('change', function () {
                 //$('#allteam').hide(300);
                 var district_id = $(this).val();
                 var districtDetails = $("#district_id option:selected").text();
@@ -291,7 +290,7 @@
 
                     },
                     dataType: "json",
-                    success: function(response) {
+                    success: function (response) {
                         $('#tahshil_id').html(response);
                         $("#fdistrict_id").val(district_id)
                         $("#districtDetails").html(districtDetails)
@@ -302,12 +301,12 @@
 
 
 
-        $('#mobileOtp').keyup(function() {
+        $('#mobileOtp').keyup(function () {
             if ($("#mobileOtp").val() != "") {
                 $(".otperror").hide();
             }
         });
-        $(document).on("click", "#changeMobile", function(e) {
+        $(document).on("click", "#changeMobile", function (e) {
             $("#evaluate").hide();
             //$("#checkEvaluate").hide();
             $("#mobileNumber").show();
@@ -318,7 +317,7 @@
             $(".otperror").html("");
             $(".otperror").hide();
         });
-        $(document).on("click", "#checkEvaluate", function(e) {
+        $(document).on("click", "#checkEvaluate", function (e) {
 
             var mobileNumber = $("#mobileNumber").val();
             var mobileOtp = $("#mobileOtp").val();
@@ -338,7 +337,7 @@
 
                     },
                     dataType: "json",
-                    success: function(response) {
+                    success: function (response) {
                         //alert(response);
                         if (response == "succcess") {
 

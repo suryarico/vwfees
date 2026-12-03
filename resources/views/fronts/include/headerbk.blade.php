@@ -23,15 +23,15 @@
 
     <link rel="canonical" href="https://tractorpaisa.com">
 
-    <link href="{{ asset('public/front/css/bootstrap.min.css') }}" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="{{ asset('public/front/css/main.css') }}">
-    <script src="{{ asset('public/front/js/jquery.min.js') }}"></script>
-    <script src="{{ asset('public/front/js/bootstrap.min.js') }}"></script>
+    <link href="{{ asset('front/css/bootstrap.min.css') }}" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="{{ asset('front/css/main.css') }}">
+    <script src="{{ asset('front/js/jquery.min.js') }}"></script>
+    <script src="{{ asset('front/js/bootstrap.min.js') }}"></script>
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <!--
-<link rel="stylesheet" href="{{ asset('public/front/css/slick-theme.css') }}">
+<link rel="stylesheet" href="{{ asset('front/css/slick-theme.css') }}">
 
-    <script src="{{ asset('public/front/js/bootstrap.min.js') }}"></script> -->
+    <script src="{{ asset('front/js/bootstrap.min.js') }}"></script> -->
 </head>
 
 <body>

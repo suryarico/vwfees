@@ -56,7 +56,7 @@
             document.getElementById("myForm").style.display = "none";
         }
     </script>
-    <script src="{{ asset('public/front/js/purecookie.js') }}"></script>
+    <script src="{{ asset('front/js/purecookie.js') }}"></script>
     </body>
 
     </html>

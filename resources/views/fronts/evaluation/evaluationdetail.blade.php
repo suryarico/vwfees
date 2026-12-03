@@ -8,7 +8,7 @@
                 <div class="mt-1 mb-1 evaluations">
                     {{-- <h3 class="pt-2 mb-1">Evaluation </h3> --}}
                     <h3 class="pt-2 mb-1">Rcommended price </h3>
-                    <img src="{{ asset('public/front/images/icons/recommended-price.svg') }}" class="img-fluid"
+                    <img src="{{ asset('front/images/icons/recommended-price.svg') }}" class="img-fluid"
                         alt="Rcommended price">
                     <div class="row">
                         <div class="col-lg-6 col-md-6 col-6 text-center est-price">
@@ -59,10 +59,10 @@
                                 <div class="evalation-row">
                                     Location <h5>
                                         {{ $userlead->state_title }}
-                                        <?php if($userlead->district!=""){?>
+                                        <?php if ($userlead->district != "") {?>
                                         ,{{ $userlead->district }}
                                         <?php } ?>
-                                        <?php if($userlead->tahshil!=""){?>
+                                        <?php if ($userlead->tahshil != "") {?>
                                         ,{{ $userlead->tahshil }}
                                         <?php } ?>
 

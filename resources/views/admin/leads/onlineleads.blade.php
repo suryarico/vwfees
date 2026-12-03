@@ -31,7 +31,7 @@
                                                 </button>
                                             </div>
                                             {{-- <div class="col-sm-4">
-                                                <a href="{{ asset('public/tractor.csv') }}" target="_BLANK"> <button
+                                                <a href="{{ asset('tractor.csv') }}" target="_BLANK"> <button
                                                         class="btn btn-warning"> <i
                                                             class="fa fa-download icon-white"><span></i> Download Upload
                                                         Format </span> </button> </a>
@@ -79,54 +79,51 @@
                                                         <td>{!! $cat->hours_title !!}</td>
                                                         <td>{!! $cat->engine !!}</td>
                                                         <td>{!! $cat->tyre !!}</td>
-                                                        <td><?php if (isset($cat->front_image)) { ?>
+                                                        <td><?php    if (isset($cat->front_image)) { ?>
                                                             @if ($cat->front_image != '')
-                                                                <?php
+                                                                                                        <?php
                                                                 $file = explode('/', $cat->front_image);
                                                                 $fileurl = $file['2']; ?>
-                                                                <a download="front_image"
-                                                                    href="{{ env('APP_URL') }}/storage/app/public/upload/<?php echo $fileurl; ?>"
-                                                                    class="label label-warning"><i
-                                                                        class="fa fa-download"></i> Front
-                                                                    Image</a>
+                                                                                                        <a download="front_image"
+                                                                                                            href="{{ env('APP_URL') }}/storage/app/public/upload/<?php            echo $fileurl; ?>"
+                                                                                                            class="label label-warning"><i class="fa fa-download"></i> Front
+                                                                                                            Image</a>
                                                             @endif
-                                                            <?php } ?>
-                                                            <?php if (isset($cat->back_image)) { ?>
+                                                            <?php    } ?>
+                                                            <?php    if (isset($cat->back_image)) { ?>
                                                             @if ($cat->back_image != '')
-                                                                <?php
+                                                                                                        <?php
                                                                 $file = explode('/', $cat->back_image);
                                                                 $fileurl = $file['2']; ?>
-                                                                <a download="back_image"
-                                                                    href="{{ env('APP_URL') }}/storage/app/public/upload/<?php echo $fileurl; ?>"
-                                                                    class="label label-warning"><i
-                                                                        class="fa fa-download"></i> Back
-                                                                    Image</a>
+                                                                                                        <a download="back_image"
+                                                                                                            href="{{ env('APP_URL') }}/storage/app/public/upload/<?php            echo $fileurl; ?>"
+                                                                                                            class="label label-warning"><i class="fa fa-download"></i> Back
+                                                                                                            Image</a>
                                                             @endif
-                                                            <?php } ?>
-                                                            <?php if (isset($cat->leftside_image)) { ?>
+                                                            <?php    } ?>
+                                                            <?php    if (isset($cat->leftside_image)) { ?>
                                                             @if ($cat->leftside_image != '')
-                                                                <?php
+                                                                                                        <?php
                                                                 $file = explode('/', $cat->leftside_image);
                                                                 $fileurl = $file['2']; ?>
-                                                                <a download="leftside_image"
-                                                                    href="{{ env('APP_URL') }}/storage/app/public/upload/<?php echo $fileurl; ?>"
-                                                                    class="label label-warning"><i
-                                                                        class="fa fa-download"></i> Left Side
-                                                                    Image</a>
+                                                                                                        <a download="leftside_image"
+                                                                                                            href="{{ env('APP_URL') }}/storage/app/public/upload/<?php            echo $fileurl; ?>"
+                                                                                                            class="label label-warning"><i class="fa fa-download"></i> Left
+                                                                                                            Side
+                                                                                                            Image</a>
                                                             @endif
-                                                            <?php } ?>
-                                                            <?php if (isset($cat->rightside_image)) { ?>
+                                                            <?php    } ?>
+                                                            <?php    if (isset($cat->rightside_image)) { ?>
                                                             @if ($cat->rightside_image != '')
-                                                                <?php
+                                                                                                        <?php
                                                                 $file = explode('/', $cat->rightside_image);
                                                                 $fileurl = $file['2']; ?>
-                                                                <a download="rightside_image"
-                                                                    href="{{ env('APP_URL') }}/storage/app/public/upload/<?php echo $fileurl; ?>"
-                                                                    class="label label-warning"> <i
-                                                                        class="fa fa-download"></i> Side
-                                                                    Image</a>
+                                                                                                        <a download="rightside_image"
+                                                                                                            href="{{ env('APP_URL') }}/storage/app/public/upload/<?php            echo $fileurl; ?>"
+                                                                                                            class="label label-warning"> <i class="fa fa-download"></i> Side
+                                                                                                            Image</a>
                                                             @endif
-                                                            <?php } ?>
+                                                            <?php    } ?>
                                                         </td>
 
                                                         {{-- <td>
@@ -296,7 +293,7 @@
     </div>
     </div>
     <script>
-        $('.getmodel').on('change', function() {
+        $('.getmodel').on('change', function () {
             //$('#allteam').hide(300);
             var brand_id = $("#brand_id").val();
             //var year_id = $("#year_id").val();
@@ -312,7 +309,7 @@
 
                 },
                 dataType: "json",
-                success: function(response) {
+                success: function (response) {
                     $('#model_id').html(response);
                 }
             });
@@ -329,7 +326,7 @@
             }]
         });
 
-        $('#state_id').on('change', function() {
+        $('#state_id').on('change', function () {
             //$('#allteam').hide(300);
             var state_id = $(this).val();
             var CSRF_TOKEN = document.querySelector('meta[name="csrf-token"]').getAttribute("content");
@@ -341,13 +338,13 @@
                     "_token": CSRF_TOKEN
                 },
                 dataType: "json",
-                success: function(response) {
+                success: function (response) {
                     $('#district_id').html(response);
 
                 }
             });
         });
-        $('#district_id').on('change', function() {
+        $('#district_id').on('change', function () {
             //$('#allteam').hide(300);
             var district_id = $(this).val();
             var CSRF_TOKEN = document.querySelector('meta[name="csrf-token"]').getAttribute("content");
@@ -359,7 +356,7 @@
                     "_token": CSRF_TOKEN
                 },
                 dataType: "json",
-                success: function(response) {
+                success: function (response) {
                     $('#tahshil_id').html(response);
 
                 }

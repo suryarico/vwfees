@@ -3,7 +3,7 @@
 
         <div class="profile clearfix">
             <div class="" align="center">
-                <h6><img src="{{asset('public/vendors/images/logo.png')}}" alt="Logo" height="80px" width="160px" /></h6>
+                <h6><img src="{{asset('vendors/images/logo.png')}}" alt="Logo" height="80px" width="160px" /></h6>
             </div></br>
 
             <div class="clearfix"></div>
@@ -40,7 +40,8 @@
             </div>
             <ul class="nav navbar-nav navbar-right">
                 <li class="">
-                    <a href="javascript:;" class="user-profile dropdown-toggle" data-toggle="dropdown" aria-expanded="false">
+                    <a href="javascript:;" class="user-profile dropdown-toggle" data-toggle="dropdown"
+                        aria-expanded="false">
                         {{ Auth::user()->name }}
                         <span class=" fa fa-angle-down"></span>
                     </a>

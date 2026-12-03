@@ -2,7 +2,7 @@
 
 @section('content')
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <link rel="stylesheet" href="{{ asset('public/css/summernote.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/summernote.css') }}">
     <div class="content-wrapper">
         <!-- Content Header (Page header) -->
         <section class="content-header">
