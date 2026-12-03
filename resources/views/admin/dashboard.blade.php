@@ -163,12 +163,12 @@
             <div class="x_content">
                 <div class="warrior-banner">
 
-                    <img src="{{ asset('public/images/logo.jpg') }}" alt="Victory Warriors" style="
-                                                 width:80px;
-                                                 height:80px;
-                                                 border-radius:50%;
-                                                 background:#fff;
-                                                 padding:5px;">
+                    <img src="{{ asset('images/logo.jpg') }}" alt="Victory Warriors" style="
+                                                     width:80px;
+                                                     height:80px;
+                                                     border-radius:50%;
+                                                     background:#fff;
+                                                     padding:5px;">
 
                     <div>
 
@@ -519,8 +519,8 @@
                     datasets: [{
 
                         data: [
-                                                                                    {{ $totalCompleted }},
-                                                                                    {{ $totalPartial }},
+                                                                                        {{ $totalCompleted }},
+                                                                                        {{ $totalPartial }},
                             {{ $totalPendingPlayers }}
                         ],
 
@@ -571,7 +571,7 @@
                     datasets: [{
 
                         data: [
-                                                        {{ $totalCollection }},
+                                                            {{ $totalCollection }},
                             {{ $totalPending }}
                         ],
 
