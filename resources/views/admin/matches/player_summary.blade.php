@@ -131,7 +131,7 @@
 
                 <h2>
                     <i class="fa fa-money text-danger"></i>
-                    Pending Fees Report
+                    Pending Fees Reports
                 </h2>
 
                 <div class="pull-right">
