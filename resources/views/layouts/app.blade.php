@@ -14,36 +14,37 @@
 
 
     <!-- Fonts -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
     <!-- Bootstrap -->
-    <link href="{{asset('public/vendors/bootstrap/dist/css/bootstrap.min.css')}}" rel="stylesheet">
+    <link href="{{asset('vendors/bootstrap/dist/css/bootstrap.min.css')}}" rel="stylesheet">
     <!-- Font Awesome -->
-    <link href="{{asset('public/vendors/font-awesome/css/font-awesome.min.css')}}" rel="stylesheet">
+    <link href="{{asset('vendors/font-awesome/css/font-awesome.min.css')}}" rel="stylesheet">
     <!-- NProgress -->
-    <link href="{{asset('public/vendors/nprogress/nprogress.css')}}" rel="stylesheet">
+    <link href="{{asset('vendors/nprogress/nprogress.css')}}" rel="stylesheet">
     <!-- Animate.css -->
-    <link href="{{asset('public/vendors/animate.css/animate.min.css')}}" rel="stylesheet">
-    <link href="{{asset('public/css/select2.min.css')}}" rel="stylesheet" />
+    <link href="{{asset('vendors/animate.css/animate.min.css')}}" rel="stylesheet">
+    <link href="{{asset('css/select2.min.css')}}" rel="stylesheet" />
 
     <!-- Custom Theme Style -->
-    <link href="{{asset('public/vendors/bootstrap-datetimepicker/build/css/bootstrap-datetimepicker.css')}}" rel="stylesheet">
-    <link rel="stylesheet" href="{{asset('public/css/jquery.dataTables.min.css')}}">
-    <link rel="stylesheet" href="{{asset('public/css/buttons.dataTables.min.css')}}">
-    <link href="{{asset('public/build/css/custom.css')}}" rel="stylesheet">
-    <script src="{{asset('public/vendors/jquery/dist/jquery.min.js')}}"></script>
+    <link href="{{asset('vendors/bootstrap-datetimepicker/build/css/bootstrap-datetimepicker.css')}}" rel="stylesheet">
+    <link rel="stylesheet" href="{{asset('css/jquery.dataTables.min.css')}}">
+    <link rel="stylesheet" href="{{asset('css/buttons.dataTables.min.css')}}">
+    <link href="{{asset('build/css/custom.css')}}" rel="stylesheet">
+    <script src="{{asset('vendors/jquery/dist/jquery.min.js')}}"></script>
     <!-- Bootstrap -->
-    <script src="{{asset('public/vendors/bootstrap/dist/js/bootstrap.min.js')}}"></script>
+    <script src="{{asset('vendors/bootstrap/dist/js/bootstrap.min.js')}}"></script>
 
 
     <!-- Datatables -->
-    <script src="{{asset('public/js/jquery.dataTables.min.js')}}"></script>
-    <script src="{{asset('public/js/dataTables.buttons.min.js')}}"></script>
-    <script src="{{asset('public/js/jszip.min.js')}}"></script>
-    <script src="{{asset('public/js/buttons.html5.min.js')}}"></script>
+    <script src="{{asset('js/jquery.dataTables.min.js')}}"></script>
+    <script src="{{asset('js/dataTables.buttons.min.js')}}"></script>
+    <script src="{{asset('js/jszip.min.js')}}"></script>
+    <script src="{{asset('js/buttons.html5.min.js')}}"></script>
 
     <!-- NProgress -->
-    <script src="{{asset('public/vendors/nprogress/nprogress.js')}}"></script>
-    <script src="{{asset('public/js/jquery.validate.min.js')}}"></script>
+    <script src="{{asset('vendors/nprogress/nprogress.js')}}"></script>
+    <script src="{{asset('js/jquery.validate.min.js')}}"></script>
 </head>
 
 
@@ -54,31 +55,31 @@
         @yield('content')
     </main>
 </div>
-<!-- <script src="{{ asset('public/frontend/js/jquery-3.6.0.min.js') }}"></script>
-<script src="{{ asset('public/frontend/js/bootstrap5.bundle.js') }}"></script>
-<script src="{{ asset('public/dist/js/adminlte.min.js') }}"></script> -->
+<!-- <script src="{{ asset('frontend/js/jquery-3.6.0.min.js') }}"></script>
+<script src="{{ asset('frontend/js/bootstrap5.bundle.js') }}"></script>
+<script src="{{ asset('dist/js/adminlte.min.js') }}"></script> -->
 
 <!-- gentela -->
-<script src="{{ asset('public/vendors/jquery/dist/jquery.min.js')}}"></script>
-<script src="{{ asset('public/vendors/bootstrap/dist/js/bootstrap.min.js') }}"></script>
-<script src="{{ asset('public/vendors/fastclick/lib/fastclick.js') }}"></script>
-<script src="{{ asset('public/vendors/nprogress/nprogress.js') }}"></script>
-<script src="{{ asset('public/vendors/iCheck/icheck.min.js') }}"></script>
-<script src="{{ asset('public/vendors/datatables.net/js/jquery.dataTables.min.js') }}"></script>
-<script src="{{ asset('public/vendors/datatables.net-bs/js/dataTables.bootstrap.min.js') }}"></script>
-<script src="{{ asset('public/vendors/datatables.net-buttons/js/dataTables.buttons.min.js') }}"></script>
-<script src="{{ asset('public/vendors/datatables.net-buttons-bs/js/buttons.bootstrap.min.js') }}"></script>
-<script src="{{ asset('public/vendors/datatables.net-buttons/js/buttons.flash.min.js') }}"></script>
-<script src="{{ asset('public/vendors/datatables.net-buttons/js/buttons.html5.min.js') }}"></script>
-<script src="{{ asset('public/vendors/datatables.net-buttons/js/buttons.print.min.js') }}"></script>
-<script src="{{ asset('public/vendors/datatables.net-fixedheader/js/dataTables.fixedHeader.min.js') }}"></script>
-<script src="{{ asset('public/vendors/datatables.net-keytable/js/dataTables.keyTable.min.js') }}"></script>
-<script src="{{ asset('public/vendors/datatables.net-responsive/js/dataTables.responsive.min.js') }}"></script>
-<script src="{{ asset('public/vendors/datatables.net-responsive-bs/js/responsive.bootstrap.js') }}"></script>
-<script src="{{ asset('public/vendors/datatables.net-scroller/js/dataTables.scroller.min.js') }}"></script>
-<script src="{{ asset('public/vendors/jszip/dist/jszip.min.js') }}"></script>
-<script src="{{ asset('public/vendors/pdfmake/build/pdfmake.min.js') }}"></script>
-<script src="{{ asset('public/vendors/pdfmake/build/vfs_fonts.js') }}"></script>
+<script src="{{ asset('vendors/jquery/dist/jquery.min.js')}}"></script>
+<script src="{{ asset('vendors/bootstrap/dist/js/bootstrap.min.js') }}"></script>
+<script src="{{ asset('vendors/fastclick/lib/fastclick.js') }}"></script>
+<script src="{{ asset('vendors/nprogress/nprogress.js') }}"></script>
+<script src="{{ asset('vendors/iCheck/icheck.min.js') }}"></script>
+<script src="{{ asset('vendors/datatables.net/js/jquery.dataTables.min.js') }}"></script>
+<script src="{{ asset('vendors/datatables.net-bs/js/dataTables.bootstrap.min.js') }}"></script>
+<script src="{{ asset('vendors/datatables.net-buttons/js/dataTables.buttons.min.js') }}"></script>
+<script src="{{ asset('vendors/datatables.net-buttons-bs/js/buttons.bootstrap.min.js') }}"></script>
+<script src="{{ asset('vendors/datatables.net-buttons/js/buttons.flash.min.js') }}"></script>
+<script src="{{ asset('vendors/datatables.net-buttons/js/buttons.html5.min.js') }}"></script>
+<script src="{{ asset('vendors/datatables.net-buttons/js/buttons.print.min.js') }}"></script>
+<script src="{{ asset('vendors/datatables.net-fixedheader/js/dataTables.fixedHeader.min.js') }}"></script>
+<script src="{{ asset('vendors/datatables.net-keytable/js/dataTables.keyTable.min.js') }}"></script>
+<script src="{{ asset('vendors/datatables.net-responsive/js/dataTables.responsive.min.js') }}"></script>
+<script src="{{ asset('vendors/datatables.net-responsive-bs/js/responsive.bootstrap.js') }}"></script>
+<script src="{{ asset('vendors/datatables.net-scroller/js/dataTables.scroller.min.js') }}"></script>
+<script src="{{ asset('vendors/jszip/dist/jszip.min.js') }}"></script>
+<script src="{{ asset('vendors/pdfmake/build/pdfmake.min.js') }}"></script>
+<script src="{{ asset('vendors/pdfmake/build/vfs_fonts.js') }}"></script>
 
 
 
