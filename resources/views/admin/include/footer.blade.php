@@ -1,7 +1,7 @@
 <!-- footer content -->
 <footer>
   <div align="center">
-    <!-- <p>Park Hospital &copy; <?php echo date("Y"); ?> - <?php echo date("Y") + 1; ?> All Rights Reserved.</p> -->
+    <p> Created & maintained by <b>Surya Pratap Singh</b></p>
   </div>
   <div class="clearfix"></div>
 </footer>
@@ -12,24 +12,24 @@
 
 
 <!-- NProgress -->
-<script src="{{asset('public/vendors/nprogress/nprogress.js')}}"></script>
+<script src="{{asset('vendors/nprogress/nprogress.js')}}"></script>
 
 <!-- Custom Theme Scripts -->
-<!-- <script src="{{asset('public/build/js/custom.min.js')}}"></script> -->
-<script src="{{asset('public/build/js/custom.js')}}"></script>
-<script src="{{asset('public/vendors/moment/min/moment.min.js')}}"></script>
-<script src="{{asset('public/vendors/bootstrap-datetimepicker/build/js/bootstrap-datetimepicker.min.js')}}"></script>
-<script src="{{asset('public/js/select2.min.js')}}"></script>
-<script src="{{asset('public/js/summernote.js')}}"></script>
+<!-- <script src="{{asset('build/js/custom.min.js')}}"></script> -->
+<script src="{{asset('build/js/custom.js')}}"></script>
+<script src="{{asset('vendors/moment/min/moment.min.js')}}"></script>
+<script src="{{asset('vendors/bootstrap-datetimepicker/build/js/bootstrap-datetimepicker.min.js')}}"></script>
+<script src="{{asset('js/select2.min.js')}}"></script>
+<script src="{{asset('js/summernote.js')}}"></script>
 <!-- pNotify -->
-<script src="{{asset('public/vendors/pnotify/dist/pnotify.js')}}"></script>
-<script src="{{asset('public/vendors/pnotify/dist/pnotify.buttons.js')}}"></script>
-<script src="{{asset('public/vendors/pnotify/dist/pnotify.nonblock.js')}}"></script>
+<script src="{{asset('vendors/pnotify/dist/pnotify.js')}}"></script>
+<script src="{{asset('vendors/pnotify/dist/pnotify.buttons.js')}}"></script>
+<script src="{{asset('vendors/pnotify/dist/pnotify.nonblock.js')}}"></script>
 
 
-<script src="{{asset('public/js/summernote.js')}}"></script>
+<script src="{{asset('js/summernote.js')}}"></script>
 <script>
-  $(document).ready(function() {
+  $(document).ready(function () {
     //$('.ui-pnotify ').remove();
   });
 
@@ -41,24 +41,24 @@
   //                             });
 </script>
 @if ($message = Session::get('success'))
-<script>
-  new PNotify({
-    title: "{{ $message }}",
-    type: 'success',
-    styling: 'bootstrap3'
-  });
-</script>
+  <script>
+    new PNotify({
+      title: "{{ $message }}",
+      type: 'success',
+      styling: 'bootstrap3'
+    });
+  </script>
 @endif
 
 
 @if ($message = Session::get('error'))
-<script>
-  new PNotify({
-    title: "{{ $message }}",
-    type: 'error',
-    styling: 'bootstrap3'
-  });
-</script>
+  <script>
+    new PNotify({
+      title: "{{ $message }}",
+      type: 'error',
+      styling: 'bootstrap3'
+    });
+  </script>
 @endif
 
 

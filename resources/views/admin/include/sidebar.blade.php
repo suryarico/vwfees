@@ -33,12 +33,61 @@
                     <li>
                         <a href="{{ route('matches.index') }}" class=""> <i class="fa fa-users"></i> Matches</a>
                     </li>
-                    <li>
+                    {{-- <li>
                         <a href="{{ route('player.report') }}" class=""> <i class="fa fa-file"></i> Player Fees
                             Report</a>
+                    </li> --}}
+                    {{-- <li>
+                        <a>
+                            <i class="fa fa-money"></i>
+                            Reports
+                            <span class="fa fa-chevron-down"></span>
+                        </a>
+
+                        <ul class="nav child_menu">
+
+                            <li>
+                                <a href="{{ route('player.report') }}" class="">
+                                    Player Ledger Report
+                                </a>
+                            </li>
+                            <li>
+                                <a href="{{ route('player.summaryreport') }}" class="">
+                                    Player Fees Summary
+                                </a>
+                            </li>
+
+
+
+                        </ul>
+                    </li> --}}
+                    <li
+                        class="{{ request()->routeIs('player.report') || request()->routeIs('player.summaryreport') ? 'active' : '' }}">
+
+                        <a>
+                            <i class="fa fa-money"></i>
+                            Reports
+                            <span class="fa fa-chevron-down"></span>
+                        </a>
+
+                        <ul class="nav child_menu"
+                            style="{{ request()->routeIs('player.report') || request()->routeIs('player.summaryreport') ? 'display:block;' : 'display:none;' }}">
+
+                            <li class="{{ request()->routeIs('player.report') ? 'current-page' : '' }}">
+                                <a href="{{ route('player.report') }}">
+                                    Player Ledger Report
+                                </a>
+                            </li>
+
+                            <li class="{{ request()->routeIs('player.summaryreport') ? 'current-page' : '' }}">
+                                <a href="{{ route('player.summaryreport') }}">
+                                    Player Fees Summary
+                                </a>
+                            </li>
+
+                        </ul>
+
                     </li>
-
-
                 </ul>
             </div>
 

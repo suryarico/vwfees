@@ -1,7 +1,51 @@
 @extends('admin.include.master')
 
 @section('content')
+    <style>
+        .report-card {
+            border-radius: 8px;
+            padding: 15px;
+            text-align: center;
+            margin-bottom: 15px;
+            font-size: 16px;
+            font-weight: 600;
+        }
 
+        .report-card span {
+            display: block;
+            font-size: 24px;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        @media(max-width:768px) {
+
+            .report-card {
+                padding: 10px;
+            }
+
+            .report-card span {
+                font-size: 18px;
+            }
+
+        }
+
+        .select2-container {
+            width: 100% !important;
+        }
+
+        .select2-selection {
+            height: 34px !important;
+        }
+
+        .select2-selection__rendered {
+            line-height: 34px !important;
+        }
+
+        .select2-selection__arrow {
+            height: 34px !important;
+        }
+    </style>
     <div class="content-wrapper">
 
         <div class="container body">
@@ -22,7 +66,7 @@
 
                         <div class="row">
 
-                            <div class="col-md-6">
+                            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
 
                                 <label>Select Player</label>
 
@@ -31,7 +75,7 @@
 
                             </div>
 
-                            <div class="col-md-3">
+                            <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
 
                                 <label>Status</label>
 
@@ -63,9 +107,9 @@
 
                         <div class="row">
 
-                            <div class="col-md-3">
+                            <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
 
-                                <div class="alert alert-info">
+                                <div class="alert alert-info report-card">
 
                                     Matches :
 
@@ -79,9 +123,9 @@
 
                             </div>
 
-                            <div class="col-md-3">
+                            <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
 
-                                <div class="alert alert-primary">
+                                <div class="alert alert-primary report-card">
 
                                     Fees :
 
@@ -95,9 +139,9 @@
 
                             </div>
 
-                            <div class="col-md-3">
+                            <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
 
-                                <div class="alert alert-success">
+                                <div class="alert alert-success report-card">
 
                                     Paid :
 
@@ -111,9 +155,9 @@
 
                             </div>
 
-                            <div class="col-md-3">
+                            <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
 
-                                <div class="alert alert-danger">
+                                <div class="alert alert-danger report-card">
 
                                     Pending :
 
@@ -128,42 +172,42 @@
                             </div>
 
                         </div>
+                        <div class="table-responsive">
+                            <table id="reportTable" class="table table-striped table-bordered">
 
-                        <table id="reportTable" class="table table-striped table-bordered">
+                                <thead>
 
-                            <thead>
+                                    <tr>
 
-                                <tr>
+                                        <th>Date</th>
+                                        <th>Match</th>
+                                        <th>Ball</th>
+                                        <th>Overs</th>
+                                        <th>Actual Fee</th>
+                                        <th>Paid</th>
+                                        <th>Pending</th>
+                                        <th>Status</th>
 
-                                    <th>Date</th>
-                                    <th>Match</th>
-                                    <th>Ball</th>
-                                    <th>Overs</th>
-                                    <th>Actual Fee</th>
-                                    <th>Paid</th>
-                                    <th>Pending</th>
-                                    <th>Status</th>
+                                    </tr>
 
-                                </tr>
+                                </thead>
 
-                            </thead>
+                                <tbody id="historyData">
 
-                            <tbody id="historyData">
+                                    <tr>
 
-                                <tr>
+                                        <td colspan="8" class="text-center">
 
-                                    <td colspan="8" class="text-center">
+                                            Please select a player
 
-                                        Please select a player
+                                        </td>
 
-                                    </td>
+                                    </tr>
 
-                                </tr>
+                                </tbody>
 
-                            </tbody>
-
-                        </table>
-
+                            </table>
+                        </div>
                     </div>
 
                 </div>

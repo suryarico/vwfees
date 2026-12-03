@@ -295,6 +295,11 @@ Route::group(['namespace' => 'Admin', 'prefix' => 'admin', 'middleware' => 'auth
             [MatchController::class, 'playerReportData']
         )->name('player.report.data');
         //end
+        Route::get(
+            '/admin/player-summary-report',
+            [MatchController::class, 'summaryReport']
+        )
+            ->name('player.summaryreport');
     });
 });
 // Route::get('/', [HomeController::class, 'index'])->name('home');

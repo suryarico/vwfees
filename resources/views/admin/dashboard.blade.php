@@ -164,11 +164,11 @@
                 <div class="warrior-banner">
 
                     <img src="{{ asset('public/images/logo.jpg') }}" alt="Victory Warriors" style="
-                                         width:80px;
-                                         height:80px;
-                                         border-radius:50%;
-                                         background:#fff;
-                                         padding:5px;">
+                                                 width:80px;
+                                                 height:80px;
+                                                 border-radius:50%;
+                                                 background:#fff;
+                                                 padding:5px;">
 
                     <div>
 
@@ -197,7 +197,7 @@
 
                 <div class="row">
 
-                    <div class="col-md-3 col-sm-6 col-xs-12">
+                    <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
 
                         <a href="{{ route('players') }}" class="btn btn-warrior btn-block quick-btn">
 
@@ -209,7 +209,7 @@
 
                     </div>
 
-                    <div class="col-md-3 col-sm-6 col-xs-12">
+                    <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
 
                         <a href="{{ route('matches.index') }}" class="btn btn-warrior btn-block quick-btn">
 
@@ -221,7 +221,7 @@
 
                     </div>
 
-                    <div class="col-md-3 col-sm-6 col-xs-12">
+                    <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
 
                         <a href="{{ route('matches.pending') }}" class="btn btn-warrior btn-block quick-btn">
 
@@ -233,7 +233,7 @@
 
                     </div>
 
-                    <div class="col-md-3 col-sm-6 col-xs-12">
+                    <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
 
                         <a href="{{ route('player.report') }}" class="btn btn-warrior btn-block quick-btn">
 
@@ -253,7 +253,7 @@
 
                 <div class="row">
 
-                    <div class="col-md-3 col-sm-6 col-xs-12">
+                    <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
 
                         <div class="dashboard-card bg-blue">
 
@@ -273,7 +273,7 @@
 
                     </div>
 
-                    <div class="col-md-3 col-sm-6 col-xs-12">
+                    <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
 
                         <div class="dashboard-card bg-green">
 
@@ -293,7 +293,7 @@
 
                     </div>
 
-                    <div class="col-md-3 col-sm-6 col-xs-12">
+                    <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
 
                         <div class="dashboard-card bg-purple">
 
@@ -313,7 +313,7 @@
 
                     </div>
 
-                    <div class="col-md-3 col-sm-6 col-xs-12">
+                    <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
 
                         <div class="dashboard-card bg-red">
 
@@ -405,7 +405,7 @@
 
                 <div class="row">
 
-                    <div class="col-md-6 col-sm-12">
+                    <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
 
                         <div class="x_panel">
 
@@ -431,7 +431,7 @@
 
                     </div>
 
-                    <div class="col-md-6 col-sm-12">
+                    <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
 
                         <div class="x_panel">
 
@@ -519,8 +519,8 @@
                     datasets: [{
 
                         data: [
-                                                                            {{ $totalCompleted }},
-                                                                            {{ $totalPartial }},
+                                                                                    {{ $totalCompleted }},
+                                                                                    {{ $totalPartial }},
                             {{ $totalPendingPlayers }}
                         ],
 
@@ -571,7 +571,7 @@
                     datasets: [{
 
                         data: [
-                                                {{ $totalCollection }},
+                                                        {{ $totalCollection }},
                             {{ $totalPending }}
                         ],
 

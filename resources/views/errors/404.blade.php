@@ -7,7 +7,7 @@
             <h1>404</h1>
             <h5>OPPS! PAGE NOT FOUND </h5>
             <p>Sorry, the page you're looking for doesn't exits. if you think something is broken, report a problem.</p>
-            <a href="{{ route('home') }}" class="btn checkbtn knowmore-btn mt-3 p-2">Back to Home page </a>
+            <a href="{{ route('admin.dashboard') }}" class="btn checkbtn knowmore-btn mt-3 p-2">Back to Home page </a>
         </div>
     </div>
 @endsection

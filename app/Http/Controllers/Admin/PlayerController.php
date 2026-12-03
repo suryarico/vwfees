@@ -55,7 +55,7 @@ class PlayerController extends Controller
         $player = Player::Create([
             'name' => $request->name,
             'mobile' => $request->mobile,
-            'status' => $request->status,
+            'status' => 1,
         ]);
         // dd($cat);
         // return response()->json(response());

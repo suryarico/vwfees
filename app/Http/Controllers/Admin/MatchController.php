@@ -378,4 +378,65 @@ class MatchController extends Controller
             'summary' => $summary
         ]);
     }
+
+    public function pendingReport()
+    {
+        $players = DB::table('players')
+            ->join('match_player_fees', 'players.id', '=', 'match_player_fees.player_id')
+            ->select(
+                'players.id',
+                'players.name',
+                'players.mobile',
+                DB::raw('COUNT(match_player_fees.id) as total_matches'),
+                DB::raw('SUM(match_player_fees.actual_fee) as total_fee'),
+                DB::raw('SUM(match_player_fees.paid_fee) as total_paid'),
+                DB::raw('SUM(match_player_fees.pending_fee) as total_pending')
+            )
+            ->groupBy(
+                'players.id',
+                'players.name',
+                'players.mobile'
+            )
+            ->havingRaw('SUM(match_player_fees.pending_fee) > 0')
+            ->orderByDesc('total_pending')
+            ->get();
+
+        return view(
+            'admin.report.pending_players',
+            compact('players')
+        );
+    }
+    public function summaryReport(Request $request)
+    {
+        $status = $request->status;
+
+        $players = DB::table('players')
+            ->join('match_player_fees', 'players.id', '=', 'match_player_fees.player_id')
+            ->select(
+                'players.id',
+                'players.name',
+                'players.mobile',
+                DB::raw('COUNT(match_player_fees.id) as total_matches'),
+                DB::raw('SUM(actual_fee) as total_fee'),
+                DB::raw('SUM(paid_fee) as total_paid'),
+                DB::raw('SUM(pending_fee) as total_pending'),
+                DB::raw('SUM(CASE WHEN pending_fee > 0 THEN 1 ELSE 0 END) as pending_matches')
+            )
+            ->groupBy(
+                'players.id',
+                'players.name',
+                'players.mobile'
+            )
+
+            ->havingRaw('SUM(pending_fee) > 0')
+
+            ->orderByDesc('total_pending')
+
+            ->get();
+
+        return view(
+            'admin.matches.player_summary',
+            compact('players')
+        );
+    }
 }
