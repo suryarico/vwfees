@@ -11,6 +11,7 @@
                         <section class="login_content">
                             <?php if (isset($msg)) { ?>
                             <div class="alert">
+                                <?php    //echo $msg; ?>
                                 <?php    echo $msg; ?>
                             </div>
                             <?php } ?>
